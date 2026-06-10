@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Backgrounds -->
+    <color name="colorBackground">#121221</color> <!-- Deep charcoal -->
+    <color name="colorSurface">#1E2032</color> <!-- Dark navy/gray -->
+    <color name="colorCardBackground">#25283D</color> <!-- Elevated card color -->
+    
+    <!-- Primary & Accents (Warm Amber/Gold) -->
+    <color name="colorPrimary">#F59E0B</color>
+    <color name="colorPrimaryDark">#D97706</color>
+    <color name="colorAccent">#FBBF24</color>
+    <color name="colorSecondary">#F97316</color> <!-- Soft coral/orange -->
+    
+    <!-- Typography -->
+    <color name="colorTextPrimary">#F1F5F9</color> <!-- Near white -->
+    <color name="colorTextSecondary">#94A3B8</color> <!-- Muted gray -->
+    <color name="colorTextHint">#64748B</color>
+    <color name="colorTextInverse">#0F172A</color> <!-- Dark text for light backgrounds -->
+    
+    <!-- Status & Feedback -->
+    <color name="colorSuccess">#10B981</color> <!-- Emerald -->
+    <color name="colorError">#F43F5E</color> <!-- Rose -->
+    <color name="colorWarning">#F59E0B</color> <!-- Amber -->
+    <color name="colorInfo">#3B82F6</color> <!-- Blue -->
+    <color name="colorDivider">#334155</color> <!-- Subtle border -->
+
+    <!-- Status Chips -->
+    <color name="statusPending">#FBBF24</color>
+    <color name="statusPreparing">#3B82F6</color>
+    <color name="statusReady">#10B981</color>
+    <color name="statusDelivered">#94A3B8</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Legacy Color Aliases (for untouched layouts) -->
+    <color name="primary_color">@color/colorPrimary</color>
+    <color name="primary_dark">@color/colorPrimaryDark</color>
+    <color name="primary_light">@color/colorCardBackground</color>
+    <color name="accent_color">@color/colorAccent</color>
+    <color name="background_light">@color/colorBackground</color>
+    <color name="text_primary">@color/colorTextPrimary</color>
+    <color name="text_secondary">@color/colorTextSecondary</color>
+    <color name="text_hint">@color/colorTextHint</color>
+    <color name="green">@color/colorSuccess</color>
+    <color name="error">@color/colorError</color>
+    <color name="warning">@color/colorWarning</color>
+    <color name="gray_dark">@color/colorDivider</color>
+</resources>

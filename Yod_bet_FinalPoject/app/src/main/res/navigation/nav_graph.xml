@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.yod_bet_finalpoject.ui.staff.TableMapFragment"
+        android:label="Table Map"
+        tools:layout="@layout/fragment_table_map" />
+
+    <fragment
+        android:id="@+id/nav_cart"
+        android:name="com.example.yod_bet_finalpoject.ui.customer.CartFragment"
+        android:label="Cart"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/nav_menu"
+        android:name="com.example.yod_bet_finalpoject.ui.customer.HomeFragment"
+        android:label="Menu"
+        tools:layout="@layout/fragment_home">
+        <argument
+            android:name="tableNumber"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_orders"
+        android:name="com.example.yod_bet_finalpoject.ui.customer.OrdersFragment"
+        android:label="Orders"
+        tools:layout="@layout/fragment_orders" />
+
+    <fragment
+        android:id="@+id/nav_food_detail"
+        android:name="com.example.yod_bet_finalpoject.ui.customer.FoodDetailFragment"
+        android:label="Food Details">
+        <argument android:name="itemId" app:argType="integer" />
+        <argument android:name="itemName" app:argType="string" />
+        <argument android:name="itemDesc" app:argType="string" />
+        <argument android:name="itemPrice" app:argType="float" />
+        <argument android:name="itemImage" app:argType="string" />
+    </fragment>
+
+</navigation>

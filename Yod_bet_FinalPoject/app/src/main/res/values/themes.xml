@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Force Dark mode globally for this premium theme -->
+    <style name="Theme.YodBet" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        
+        <!-- Backgrounds -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorTextPrimary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Custom Widget Styles -->
+        <item name="materialButtonStyle">@style/Widget.YodBet.Button.Primary</item>
+        <item name="textInputStyle">@style/Widget.YodBet.TextInputLayout</item>
+        <item name="materialCardViewStyle">@style/Widget.YodBet.CardView</item>
+
+        <!-- Bottom Navigation -->
+        <item name="bottomNavigationStyle">@style/Widget.YodBet.BottomNavigationView</item>
+    </style>
+
+    <style name="Theme.YodBet.Splash" parent="Theme.YodBet">
+        <!-- Define splash screen if needed, keeping it same for now -->
+    </style>
+
+    <style name="Widget.YodBet.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/colorSurface</item>
+        <item name="itemIconTint">@color/nav_item_colors</item>
+        <item name="itemTextColor">@color/nav_item_colors</item>
+        <item name="itemRippleColor">@color/colorPrimary</item>
+    </style>
+</resources>

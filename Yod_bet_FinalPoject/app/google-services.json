@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "132403066026",
+    "project_id": "nadavcohenyodbet",
+    "storage_bucket": "nadavcohenyodbet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132403066026:android:15c74e5d2f707f8df48cd3",
+        "android_client_info": {
+          "package_name": "com.example.missiontwo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBskkHcgqvjgARRPXR4sljAtZnsWpy-Yw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:132403066026:android:05dfb4ecbad9f8b7f48cd3",
+        "android_client_info": {
+          "package_name": "com.example.yod_bet_finalpoject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBskkHcgqvjgARRPXR4sljAtZnsWpy-Yw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
